@@ -9,7 +9,7 @@
 
 <br>
 
-[![Download for Windows](https://img.shields.io/badge/%E2%AC%87%20Download%20for%20Windows-v2.0-0b6b6b?style=for-the-badge&labelColor=063d3f)](../../releases/latest)
+> **Download temporarily paused.** The Microsoft Store version is coming soon. / التنزيل متوقف مؤقتًا. نسخة متجر Microsoft قادمة قريبًا.
 
 ![Windows 10 and 11](https://img.shields.io/badge/Windows-10%20%7C%2011-0b6b6b?style=flat-square&labelColor=063d3f)
 ![English and Arabic](https://img.shields.io/badge/English%20%C2%B7%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-e2be6e?style=flat-square&labelColor=063d3f)
@@ -79,7 +79,7 @@ Pick your country and city, and Hayya suggests the calculation method used where
 
 ## Get started in three steps
 
-1. **Download** `HayyaAdhanDesktop_2.0_Setup.exe` from the [latest release](../../releases/latest).
+1. **Download** is temporarily paused. The Microsoft Store version is coming soon.
 2. **Run it.** Choose **English** or **العربية**. No administrator rights needed.
 3. **Choose your city** in Settings. That is all.
 
