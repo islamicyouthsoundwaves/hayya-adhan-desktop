@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hayya Adhan Desktop - Prayer times and Adhan for Windows | هيّا أذان</title>
+<meta name="description" content="Free prayer times and Adhan on your Windows desktop. English and Arabic, Hijri date, no ads, no tracking. A project of Islamic Youth Soundwaves.">
+<meta property="og:title" content="Hayya Adhan Desktop">
+<meta property="og:description" content="Prayer times and Adhan, always on your desktop. Free. English and Arabic.">
+<meta property="og:image" content="assets/social-preview.png">
+<style>
+:root{--t0:#043436;--t1:#085c5c;--t2:#0b6b6b;--gold:#e2be6e;--cream:#faf4e6;--ink:#10292b}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Segoe UI Variable Text","Segoe UI",system-ui,-apple-system,"Noto Naskh Arabic","Amiri",sans-serif;color:var(--cream);background:var(--t0);line-height:1.6}
+html[lang=ar] body{font-family:"Segoe UI","Noto Naskh Arabic","Amiri",system-ui,sans-serif}
+html[lang=ar] .en,html[lang=en] .ar{display:none}
+a{color:inherit}
+.pattern{background-color:var(--t0);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120' fill='none' stroke='%23e2be6e' stroke-opacity='.16' stroke-width='1.2'%3E%3Cpath d='M60 10 L82 38 L110 60 L82 82 L60 110 L38 82 L10 60 L38 38 Z'/%3E%3Crect x='28' y='28' width='64' height='64'/%3E%3Crect x='28' y='28' width='64' height='64' transform='rotate(45 60 60)'/%3E%3Ccircle cx='60' cy='60' r='14'/%3E%3C/svg%3E")}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+header.top{position:sticky;top:0;z-index:10;background:rgba(4,52,54,.92);backdrop-filter:blur(8px);border-bottom:1px solid rgba(226,190,110,.28)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:600;text-decoration:none}
+.brand img{width:38px;height:38px}
+nav{display:flex;align-items:center;gap:22px}
+nav a{text-decoration:none;opacity:.9;font-size:15px}
+nav a:hover{color:var(--gold)}
+.lang{border:1px solid var(--gold);color:var(--gold);background:transparent;border-radius:999px;padding:6px 16px;font:inherit;font-size:15px;cursor:pointer}
+.lang:hover{background:var(--gold);color:var(--t0)}
+.btn{display:inline-block;background:var(--gold);color:#2a1e03;font-weight:700;text-decoration:none;padding:16px 34px;border-radius:999px;font-size:18px;box-shadow:0 8px 26px rgba(0,0,0,.35);transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--cream);border:1px solid rgba(226,190,110,.6);box-shadow:none}
+.hero{padding:72px 0 40px;background:radial-gradient(ellipse at 30% 20%,rgba(11,107,107,.65),transparent 60%),linear-gradient(160deg,var(--t1),var(--t0)) }
+.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(38px,5.4vw,68px);line-height:1.08;margin:0 0 8px;letter-spacing:-.5px}
+.hero .arname{font-family:"Amiri","Noto Naskh Arabic",serif;color:var(--gold);font-size:clamp(34px,4.5vw,56px);margin:0 0 14px;line-height:1.3}
+.hero p.lead{font-size:clamp(18px,2vw,22px);opacity:.92;max-width:34em;margin:0 0 28px}
+.cta{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.badges{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.badge{border:1px solid rgba(226,190,110,.55);background:rgba(255,255,255,.07);border-radius:999px;padding:6px 16px;font-size:14px}
+.shots{position:relative;min-height:330px}
+.shots img{width:100%;border-radius:18px;box-shadow:0 24px 60px rgba(0,0,0,.5);border:1px solid rgba(226,190,110,.45);display:block}
+.shots .s2{position:absolute;width:86%;bottom:-34px;inset-inline-start:-12%}
+.shots{margin-bottom:34px}
+section{padding:84px 0}
+section h2{font-size:clamp(28px,3.6vw,42px);text-align:center;margin:0 0 10px}
+section .sub{text-align:center;opacity:.85;max-width:40em;margin:0 auto 48px;font-size:18px}
+.rule{width:140px;height:14px;margin:0 auto 22px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='14' fill='none' stroke='%23e2be6e' stroke-width='1.5'%3E%3Cpath d='M0 7H56M84 7H140'/%3E%3Cpath d='M70 1L76 7L70 13L64 7Z' fill='%23e2be6e'/%3E%3C/svg%3E") center/contain no-repeat}
+.alt{background:linear-gradient(180deg,#053e40,#032d2f)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{background:rgba(255,255,255,.06);border:1px solid rgba(226,190,110,.3);border-radius:20px;padding:30px}
+.card .ico{width:54px;height:54px;border-radius:14px;background:rgba(226,190,110,.15);border:1px solid rgba(226,190,110,.5);display:grid;place-items:center;font-size:26px;margin-bottom:16px}
+.card h3{margin:0 0 8px;font-size:22px;color:var(--gold)}
+.card p{margin:0;opacity:.92}
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.step{position:relative;padding:30px;border-radius:20px;background:rgba(255,255,255,.05);border:1px solid rgba(226,190,110,.28)}
+.step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--gold);color:#2a1e03;font-weight:800;font-size:22px;margin-bottom:14px}
+.step h3{margin:0 0 6px;font-size:21px}
+.step p{margin:0;opacity:.9}
+.note{max-width:760px;margin:30px auto 0;padding:16px 22px;border-radius:14px;background:rgba(226,190,110,.12);border:1px solid rgba(226,190,110,.4);font-size:16px}
+figure{margin:0 0 44px}
+figure img{width:100%;display:block;border-radius:20px;border:1px solid rgba(226,190,110,.4);box-shadow:0 20px 50px rgba(0,0,0,.45)}
+.video{aspect-ratio:16/9;border-radius:20px;border:1px dashed rgba(226,190,110,.6);display:grid;place-items:center;text-align:center;background:rgba(255,255,255,.04);font-size:20px;opacity:.9;margin-bottom:44px}
+table{width:100%;max-width:820px;margin:0 auto;border-collapse:collapse;font-size:16px}
+th,td{padding:12px 16px;border-bottom:1px solid rgba(226,190,110,.25);text-align:start}
+th{color:var(--gold)}
+code{background:rgba(0,0,0,.35);padding:2px 8px;border-radius:6px;direction:ltr;unicode-bidi:isolate}
+pre{background:rgba(0,0,0,.4);padding:16px 20px;border-radius:12px;overflow:auto;direction:ltr;text-align:left;max-width:760px;margin:18px auto}
+details{max-width:820px;margin:0 auto 12px;background:rgba(255,255,255,.05);border:1px solid rgba(226,190,110,.28);border-radius:14px;padding:16px 22px}
+summary{cursor:pointer;font-weight:600;font-size:18px}
+details p{margin:10px 0 0;opacity:.92}
+.final{text-align:center;padding:96px 0}
+.final h2{margin-bottom:24px}
+footer{border-top:1px solid rgba(226,190,110,.28);padding:36px 0;text-align:center;font-size:15px;opacity:.9}
+footer a{margin:0 10px;color:var(--gold)}
+@media(max-width:860px){.hero .wrap,.grid3,.steps{grid-template-columns:1fr}nav a.hide{display:none}.shots .s2{position:static;width:100%;margin-top:16px}.shots{margin-bottom:0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#top"><img src="assets/icon.png" alt=""><span>Hayya Adhan Desktop</span></a>
+  <nav>
+    <a class="hide" href="#features"><span class="en">Features</span><span class="ar">المزايا</span></a>
+    <a class="hide" href="#start"><span class="en">Get started</span><span class="ar">ابدأ</span></a>
+    <a class="hide" href="#privacy"><span class="en">Privacy</span><span class="ar">الخصوصية</span></a>
+    <button class="lang" id="langBtn" type="button" aria-label="Language / اللغة"><span class="en">العربية</span><span class="ar">English</span></button>
+  </nav>
+</div></header>
+
+<main id="top">
+<section class="hero pattern" style="padding-top:72px"><div class="wrap">
+  <div>
+    <p class="arname" aria-hidden="true">هيّا أذان</p>
+    <h1>Hayya Adhan Desktop</h1>
+    <p class="lead"><span class="en">Prayer times and Adhan, always on your desktop. A free, quiet companion that keeps the next prayer in view and calls you at the right moment.</span><span class="ar">مواقيت الصلاة والأذان، دائمًا أمامك على سطح المكتب. رفيق مجاني وهادئ يعرض لك الوقت المتبقي للصلاة القادمة وينبّهك عند حلول موعدها.</span></p>
+    <div class="cta">
+      <a class="btn" href="https://github.com/islamicyouthsoundwaves/hayya-adhan-desktop/releases/latest"><span class="en">Download for Windows</span><span class="ar">تحميل التطبيق لـ Windows</span></a>
+      <a class="btn ghost" href="#start"><span class="en">How it works</span><span class="ar">كيف يعمل</span></a>
+    </div>
+    <div class="badges">
+      <span class="badge"><span class="en">Free</span><span class="ar">مجاني</span></span>
+      <span class="badge">Windows 10 &amp; 11</span>
+      <span class="badge">English · العربية</span>
+      <span class="badge"><span class="en">No ads · No tracking</span><span class="ar">بلا إعلانات · بلا تتبّع</span></span>
+    </div>
+  </div>
+  <div class="shots">
+    <img src="assets/widget-en.png" alt="Hayya widget in English showing the countdown to Dhuhr">
+    <img class="s2" src="assets/widget-ar.png" alt="Hayya widget in Arabic">
+  </div>
+</div></section>
+
+<section id="features" class="alt"><div class="wrap">
+  <div class="rule"></div>
+  <h2><span class="en">Made for a busy day</span><span class="ar">صُمّم ليناسب يومك المزدحم</span></h2>
+  <p class="sub"><span class="en">Everything you need to keep your prayers on time, and nothing you don't.</span><span class="ar">كل ما تحتاجه لتحافظ على صلواتك في وقتها، ولا شيء زائد.</span></p>
+  <div class="grid3">
+    <div class="card"><div class="ico">⏳</div><h3><span class="en">Always in view</span><span class="ar">دائمًا أمامك</span></h3><p><span class="en">A clean countdown on your desktop and beside the taskbar clock. A glance tells you how long is left.</span><span class="ar">عدّاد تنازلي واضح على سطح المكتب وبجانب ساعة شريط المهام. بنظرة واحدة تعرف الوقت المتبقي للصلاة القادمة.</span></p></div>
+    <div class="card"><div class="ico">🔔</div><h3><span class="en">Calls you on time</span><span class="ar">ينبّهك عند دخول وقت الصلاة</span></h3><p><span class="en">A pop-up, a beep or the Adhan, chosen separately for each prayer. Use the built-in recordings or your own MP3.</span><span class="ar">اختر لكل صلاة نافذة تنبيه أو صوت تنبيه أو أذانًا. استخدم التسجيلات المرفقة أو ملف MP3 من اختيارك.</span></p></div>
+    <div class="card"><div class="ico">🌐</div><h3><span class="en">English and Arabic</span><span class="ar">العربية والإنجليزية</span></h3><p><span class="en">Full right-to-left Arabic, the Hijri date, and numbers that follow your language. Switch any time.</span><span class="ar">واجهة عربية كاملة من اليمين إلى اليسار، مع التاريخ الهجري وأرقام تُعرض وفق اللغة المختارة. غيّر اللغة متى شئت.</span></p></div>
+    <div class="card"><div class="ico">📍</div><h3><span class="en">Right for your city</span><span class="ar">مناسب لمدينتك</span></h3><p><span class="en">Search your city and Hayya suggests the calculation method used where you live. Fine-tune by minutes to match your mosque.</span><span class="ar">ابحث عن مدينتك ليقترح التطبيق طريقة حساب المواقيت المتّبعة في بلدك. ويمكنك ضبط المواقيت بالدقائق لتتوافق مع مواقيت مسجدك المحلي.</span></p></div>
+    <div class="card"><div class="ico">🎨</div><h3><span class="en">Your look</span><span class="ar">مظهر يناسب ذوقك</span></h3><p><span class="en">Four colour styles, any size, any place on the screen, or show only the taskbar countdown.</span><span class="ar">اختر من أربعة أنماط لونية، وحدّد الحجم والموقع المناسبين لك على الشاشة، أو اكتفِ بالعدّاد في شريط المهام.</span></p></div>
+    <div class="card"><div class="ico">🛡️</div><h3><span class="en">Private by design</span><span class="ar">خصوصيتك أولًا</span></h3><p><span class="en">No account, no ads, no tracking. Your settings stay on your computer.</span><span class="ar">بلا حساب ولا إعلانات ولا تتبّع. تبقى إعداداتك على جهازك.</span></p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="rule"></div>
+  <h2><span class="en">See it in action</span><span class="ar">شاهده وهو يعمل</span></h2>
+  <p class="sub"><span class="en">Every picture here is the real app.</span><span class="ar">كل صورة هنا من التطبيق الحقيقي.</span></p>
+  <figure><video controls preload="metadata" playsinline poster="assets/video-poster.png" style="width:100%;display:block;border-radius:20px;border:1px solid rgba(226,190,110,.4);box-shadow:0 20px 50px rgba(0,0,0,.45)"><source src="assets/Hayya_demo.mp4" type="video/mp4"></video></figure>
+  <figure><img src="assets/widget-styles.png" alt="The widget in four colour styles"></figure>
+  <figure><img src="assets/taskbar.png" alt="Countdown beside the taskbar clock"></figure>
+  <figure><img src="assets/settings-en-ar.png" alt="Settings in English and Arabic"></figure>
+</div></section>
+
+<section id="start" class="alt"><div class="wrap">
+  <div class="rule"></div>
+  <h2><span class="en">Ready in three steps</span><span class="ar">جاهز في ثلاث خطوات</span></h2>
+  <p class="sub"><span class="en">No administrator rights. Nothing else to install.</span><span class="ar">لا يحتاج إلى صلاحيات المسؤول أو تثبيت برامج إضافية.</span></p>
+  <div class="steps">
+    <div class="step"><h3><span class="en">Download</span><span class="ar">حمّل</span></h3><p><span class="en">Get <code>HayyaAdhanDesktop_2.0_Setup.exe</code> from the download page.</span><span class="ar">نزّل الملف <code>HayyaAdhanDesktop_2.0_Setup.exe</code> من صفحة التنزيل.</span></p></div>
+    <div class="step"><h3><span class="en">Run Setup</span><span class="ar">شغّل المثبّت</span></h3><p><span class="en">Choose English or العربية and follow the wizard.</span><span class="ar">اختر العربية أو English واتبع الخطوات.</span></p></div>
+    <div class="step"><h3><span class="en">Choose your city</span><span class="ar">اختر مدينتك</span></h3><p><span class="en">Search for your city in Settings. That's all.</span><span class="ar">ابحث عن مدينتك في الإعدادات. وهذا كل شيء.</span></p></div>
+  </div>
+  <div class="note"><span class="en"><b>"Windows protected your PC"?</b> Hayya is new and not code-signed yet, so Windows may ask once. Click <b>More info</b>, then <b>Run anyway</b>. Download only from the official page and check the fingerprint below.</span><span class="ar"><b>رسالة «Windows protected your PC»؟</b> التطبيق جديد ولم يُوقَّع رقميًا بعد، لذلك قد يعرض Windows رسالة تحذير عند التثبيت. انقر <b>More info</b> ثم <b>Run anyway</b>. نزّل من الصفحة الرسمية فقط وتحقق من البصمة أدناه.</span></div>
+</div></section>
+
+<section id="privacy"><div class="wrap">
+  <div class="rule"></div>
+  <h2><span class="en">Safe and private</span><span class="ar">الأمان والخصوصية</span></h2>
+  <p class="sub"><span class="en">Hayya connects only to these services, and only for these reasons.</span><span class="ar">يتصل التطبيق بهذه الخدمات فقط، ولهذه الأسباب فقط.</span></p>
+  <table>
+    <tr><th>Service</th><th><span class="en">Used for</span><span class="ar">الغرض</span></th></tr>
+    <tr><td><code>api.aladhan.com</code></td><td><span class="en">Prayer times for your location</span><span class="ar">مواقيت الصلاة لموقعك</span></td></tr>
+    <tr><td><code>geocoding-api.open-meteo.com</code></td><td><span class="en">City search, only when you search</span><span class="ar">البحث عن المدن عند طلبك فقط</span></td></tr>
+    <tr><td><code>ipwho.is</code></td><td><span class="en">Approximate location, only if you press "Detect my location" or turn on the optional check at startup</span><span class="ar">تحديد الموقع التقريبي، فقط عند الضغط على «تحديد موقعي تلقائيًا» أو عند تفعيل التحقق الاختياري عند التشغيل</span></td></tr>
+  </table>
+  <h3 style="text-align:center;margin:44px 0 0"><span class="en">Check your download</span><span class="ar">تحقق من سلامة الملف</span></h3>
+  <p class="sub" style="margin:8px auto 0"><span class="en">Compare the result with the fingerprint listed next to the download.</span><span class="ar">قارن الناتج بالبصمة المكتوبة بجانب رابط التنزيل.</span></p>
+  <pre>Get-FileHash .\HayyaAdhanDesktop_2.0_Setup.exe</pre>
+</div></section>
+
+<section class="alt"><div class="wrap">
+  <div class="rule"></div>
+  <h2><span class="en">Questions</span><span class="ar">أسئلة شائعة</span></h2>
+  <p class="sub" style="margin-bottom:30px"></p>
+  <details><summary><span class="en">Does it work offline?</span><span class="ar">هل يعمل دون إنترنت؟</span></summary><p><span class="en">Times are downloaded and saved, so it keeps working offline for several weeks and refreshes when you are back online.</span><span class="ar">تُنزَّل المواقيت وتُحفظ على جهازك، ليواصل التطبيق العمل دون إنترنت لعدة أسابيع، ويحدّث المواقيت عند عودة الاتصال.</span></p></details>
+  <details><summary><span class="en">Are the times accurate?</span><span class="ar">هل المواقيت دقيقة؟</span></summary><p><span class="en">They come from AlAdhan for your location and the method you choose. Please compare with your local mosque and adjust the method, the Asr setting or the minutes if your community follows a different one.</span><span class="ar">تُحدَّد المواقيت عبر خدمة AlAdhan وفق موقعك وطريقة الحساب التي تختارها. يُرجى مقارنتها بمواقيت مسجدك المحلي، وتعديل طريقة الحساب أو إعداد وقت العصر أو ضبط الدقائق عند الحاجة.</span></p></details>
+  <details><summary><span class="en">Can I use my own Adhan?</span><span class="ar">هل أستطيع استخدام أذان خاص بي؟</span></summary><p><span class="en">Yes. In Settings, Alerts, choose your own MP3 for the short Adhan, the full Adhan or the Fajr Adhan.</span><span class="ar">نعم. من الإعدادات ثم التنبيهات اختر ملف MP3 خاصًّا بك للأذان القصير أو الأذان الكامل أو أذان الفجر.</span></p></details>
+  <details><summary><span class="en">Which Windows versions work?</span><span class="ar">ما إصدارات Windows المدعومة؟</span></summary><p><span class="en">Windows 10 and Windows 11.</span><span class="ar">Windows 10 و Windows 11.</span></p></details>
+  <details><summary><span class="en">I found a problem</span><span class="ar">وجدت مشكلة</span></summary><p><span class="en">Settings, About, Report a problem opens an email draft. Nothing is sent automatically.</span><span class="ar">انتقل إلى الإعدادات، ثم «حول»، واضغط «الإبلاغ عن مشكلة» لفتح مسودة رسالة بريد إلكتروني. لا يُرسَل شيء تلقائيًا.</span></p></details>
+</div></section>
+
+<section class="final pattern"><div class="wrap">
+  <h2><span class="en">Keep the next prayer in view</span><span class="ar">اجعل الصلاة القادمة أمام عينيك</span></h2>
+  <a class="btn" href="https://github.com/islamicyouthsoundwaves/hayya-adhan-desktop/releases/latest"><span class="en">Download for Windows</span><span class="ar">تحميل التطبيق لـ Windows</span></a>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <p><span class="en">A free project of</span><span class="ar">مشروع مجاني من</span> <b>Islamic Youth Soundwaves</b></p>
+  <p><a href="https://www.youtube.com/@IslamicYouthSoundwaves">YouTube</a><a href="https://www.tiktok.com/@islamicyouthsoundwaves">TikTok</a><a href="https://www.instagram.com/islamicyouthsoundwave/">Instagram</a><a href="mailto:islamicyouthsoundwaves@gmail.com">Email</a></p>
+  <p style="opacity:.7;font-size:13px">© Islamic Youth Soundwaves. Prayer times: AlAdhan.com · City search: Open-Meteo (GeoNames) · Approximate location: ipwho.is</p>
+</div></footer>
+
+<script>
+(function(){
+  var h=document.documentElement,b=document.getElementById('langBtn');
+  function set(l){h.lang=l;h.dir=l==='ar'?'rtl':'ltr';try{localStorage.setItem('hayya-lang',l)}catch(e){}}
+  var s=null;try{s=localStorage.getItem('hayya-lang')}catch(e){}
+  set(s||((navigator.language||'').toLowerCase().indexOf('ar')===0?'ar':'en'));
+  b.addEventListener('click',function(){set(h.lang==='ar'?'en':'ar')});
+})();
+</script>
+</body>
+</html>
