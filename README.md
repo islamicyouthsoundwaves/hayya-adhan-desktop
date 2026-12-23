@@ -95,6 +95,8 @@ Get-FileHash .\HayyaAdhanDesktop_2.0_Setup.exe
 
 The result must match the line in `SHA256SUMS.txt`. If it doesn't, don't run the file.
 
+Scanned on VirusTotal: **0 of 70** security vendors flagged this file. [See the public report](https://www.virustotal.com/gui/file/ad66e637042fef290f7c9d16cecd3c6c152c77448d239b49a088462beb357379).
+
 ## Privacy
 
 - **No account. No ads. No tracking. No analytics.** Your settings stay on your computer.
