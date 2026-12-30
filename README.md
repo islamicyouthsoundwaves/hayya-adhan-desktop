@@ -9,7 +9,7 @@
 
 <br>
 
-[![Download for Windows](https://img.shields.io/badge/%E2%AC%87%20Download%20for%20Windows-v2.1-0b6b6b?style=for-the-badge&labelColor=063d3f)](../../releases/latest)
+[![Download for Windows](https://img.shields.io/badge/%E2%AC%87%20Download%20for%20Windows-v2.2-0b6b6b?style=for-the-badge&labelColor=063d3f)](../../releases/latest)
 
 ![Windows 10 and 11](https://img.shields.io/badge/Windows-10%20%7C%2011-0b6b6b?style=flat-square&labelColor=063d3f)
 ![English and Arabic](https://img.shields.io/badge/English%20%C2%B7%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-e2be6e?style=flat-square&labelColor=063d3f)
@@ -37,7 +37,7 @@ A clean countdown on your desktop and next to the taskbar clock. Glance, and you
 <td width="33%" valign="top">
 
 ### Calls you on time
-A pop-up, a beep or the Adhan, set separately for each prayer. Full Adhan, short Adhan, or your own recording.
+A pop-up, a beep or the Adhan, set separately for each prayer. Short Adhan, full Adhan, the full Adhan followed by a dua, or your own recording.
 
 </td>
 <td width="33%" valign="top">
@@ -69,7 +69,7 @@ Full English and Arabic, with the Hijri date. Numbers follow the language you ch
 
 ## Settings made simple
 
-Pick your country and city, and Hayya suggests the calculation method used where you live. You can fine-tune every prayer by a few minutes to match your local mosque.
+Pick your country and city from a built-in list of about 238,000 places (it works offline), and Hayya suggests the calculation method used where you live. You can fine-tune every prayer by a few minutes to match your local mosque.
 
 <div align="center">
 <img src="assets/settings-en-ar.png" alt="Settings window in English and in Arabic" width="100%">
@@ -79,7 +79,7 @@ Pick your country and city, and Hayya suggests the calculation method used where
 
 ## Get started in three steps
 
-1. **Download** `HayyaAdhanDesktop_2.1_Setup.exe` from the [latest release](../../releases/latest).
+1. **Download** `HayyaAdhanDesktop_2.2_Setup.exe` from the [latest release](../../releases/latest).
 2. **Run it.** Choose **English** or **العربية**. No administrator rights needed.
 3. **Choose your city** in Settings. That is all.
 
@@ -90,12 +90,10 @@ Pick your country and city, and Hayya suggests the calculation method used where
 Every release lists a SHA256 fingerprint in `SHA256SUMS.txt`. To check your file, open PowerShell and run:
 
 ```powershell
-Get-FileHash .\HayyaAdhanDesktop_2.1_Setup.exe
+Get-FileHash .\HayyaAdhanDesktop_2.2_Setup.exe
 ```
 
 The result must match the line in `SHA256SUMS.txt`. If it doesn't, don't run the file.
-
-Scanned on VirusTotal: **0 of 70** security vendors flagged this file. [See the public report](https://www.virustotal.com/gui/file/ad66e637042fef290f7c9d16cecd3c6c152c77448d239b49a088462beb357379).
 
 ## Privacy
 
@@ -105,7 +103,7 @@ Scanned on VirusTotal: **0 of 70** security vendors flagged this file. [See the 
 | Service | Used for |
 |---|---|
 | `api.aladhan.com` | Prayer times for your location |
-| `geocoding-api.open-meteo.com` | City search, only when you search |
+| `geocoding-api.open-meteo.com` | Search for small places that are not in the built-in city list, only when you search |
 | `ipwho.is` | Approximate location, only if you press "Detect my location" or turn on the optional check at startup |
 
 ## Accuracy
@@ -145,7 +143,7 @@ Settings > About > Report a problem opens an email draft. Nothing is sent automa
 
 ## Credits
 
-Prayer times: AlAdhan.com. City search: Open-Meteo (GeoNames data). Approximate location: ipwho.is. Country names: iso-codes and Unicode ICU.
+Prayer times: AlAdhan.com. City list: [GeoNames](https://www.geonames.org) (CC BY 4.0). Search for small places: Open-Meteo. Approximate location: ipwho.is. Country names: iso-codes and Unicode ICU.
 
 <div align="center">
 
