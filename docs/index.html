@@ -121,7 +121,7 @@ footer a{margin:0 10px;color:var(--gold)}
   <p class="sub"><span class="en">Everything you need to keep your prayers on time, and nothing you don't.</span><span class="ar">كل ما تحتاجه لتحافظ على صلواتك في وقتها، ولا شيء زائد.</span></p>
   <div class="grid3">
     <div class="card"><div class="ico">⏳</div><h3><span class="en">Always in view</span><span class="ar">دائمًا أمامك</span></h3><p><span class="en">A clean countdown on your desktop and beside the taskbar clock. A glance tells you how long is left.</span><span class="ar">عدّاد تنازلي واضح على سطح المكتب وبجانب ساعة شريط المهام. بنظرة واحدة تعرف الوقت المتبقي للصلاة القادمة.</span></p></div>
-    <div class="card"><div class="ico">🔔</div><h3><span class="en">Calls you on time</span><span class="ar">ينبّهك عند دخول وقت الصلاة</span></h3><p><span class="en">A pop-up, a beep or the Adhan, chosen separately for each prayer. Use the built-in recordings or your own MP3.</span><span class="ar">اختر لكل صلاة نافذة تنبيه أو صوت تنبيه أو أذانًا. استخدم التسجيلات المرفقة أو ملف MP3 من اختيارك.</span></p></div>
+    <div class="card"><div class="ico">🔔</div><h3><span class="en">Calls you on time</span><span class="ar">ينبّهك عند دخول وقت الصلاة</span></h3><p><span class="en">A pop-up, a beep, the Adhan, or the Adhan followed by a dua, chosen separately for each prayer. Use the built-in recordings or your own MP3.</span><span class="ar">اختر لكل صلاة نافذة تنبيه أو صوت تنبيه أو أذانًا، أو الأذان يتبعه دعاء بعد الأذان. استخدم التسجيلات المرفقة أو ملف MP3 من اختيارك.</span></p></div>
     <div class="card"><div class="ico">🌐</div><h3><span class="en">English and Arabic</span><span class="ar">العربية والإنجليزية</span></h3><p><span class="en">Full right-to-left Arabic, the Hijri date, and numbers that follow your language. Switch any time.</span><span class="ar">واجهة عربية كاملة من اليمين إلى اليسار، مع التاريخ الهجري وأرقام تُعرض وفق اللغة المختارة. غيّر اللغة متى شئت.</span></p></div>
     <div class="card"><div class="ico">📍</div><h3><span class="en">Right for your city</span><span class="ar">مناسب لمدينتك</span></h3><p><span class="en">Search your city and Hayya suggests the calculation method used where you live. Fine-tune by minutes to match your mosque.</span><span class="ar">ابحث عن مدينتك ليقترح التطبيق طريقة حساب المواقيت المتّبعة في بلدك. ويمكنك ضبط المواقيت بالدقائق لتتوافق مع مواقيت مسجدك المحلي.</span></p></div>
     <div class="card"><div class="ico">🎨</div><h3><span class="en">Your look</span><span class="ar">مظهر يناسب ذوقك</span></h3><p><span class="en">Four colour styles, any size, any place on the screen, or show only the taskbar countdown.</span><span class="ar">اختر من أربعة أنماط لونية، وحدّد الحجم والموقع المناسبين لك على الشاشة، أو اكتفِ بالعدّاد في شريط المهام.</span></p></div>
@@ -144,7 +144,7 @@ footer a{margin:0 10px;color:var(--gold)}
   <h2><span class="en">Ready in three steps</span><span class="ar">جاهز في ثلاث خطوات</span></h2>
   <p class="sub"><span class="en">No administrator rights. Nothing else to install.</span><span class="ar">لا يحتاج إلى صلاحيات المسؤول أو تثبيت برامج إضافية.</span></p>
   <div class="steps">
-    <div class="step"><h3><span class="en">Download</span><span class="ar">حمّل</span></h3><p><span class="en">Get <code>HayyaAdhanDesktop_2.1_Setup.exe</code> from the download page.</span><span class="ar">نزّل الملف <code>HayyaAdhanDesktop_2.1_Setup.exe</code> من صفحة التنزيل.</span></p></div>
+    <div class="step"><h3><span class="en">Download</span><span class="ar">حمّل</span></h3><p><span class="en">Get <code>HayyaAdhanDesktop_2.2_Setup.exe</code> from the download page.</span><span class="ar">نزّل الملف <code>HayyaAdhanDesktop_2.2_Setup.exe</code> من صفحة التنزيل.</span></p></div>
     <div class="step"><h3><span class="en">Run Setup</span><span class="ar">شغّل المثبّت</span></h3><p><span class="en">Choose English or العربية and follow the wizard.</span><span class="ar">اختر العربية أو English واتبع الخطوات.</span></p></div>
     <div class="step"><h3><span class="en">Choose your city</span><span class="ar">اختر مدينتك</span></h3><p><span class="en">Search for your city in Settings. That's all.</span><span class="ar">ابحث عن مدينتك في الإعدادات. وهذا كل شيء.</span></p></div>
   </div>
@@ -158,20 +158,19 @@ footer a{margin:0 10px;color:var(--gold)}
   <table>
     <tr><th>Service</th><th><span class="en">Used for</span><span class="ar">الغرض</span></th></tr>
     <tr><td><code>api.aladhan.com</code></td><td><span class="en">Prayer times for your location</span><span class="ar">مواقيت الصلاة لموقعك</span></td></tr>
-    <tr><td><code>geocoding-api.open-meteo.com</code></td><td><span class="en">City search, only when you search</span><span class="ar">البحث عن المدن عند طلبك فقط</span></td></tr>
+    <tr><td><code>geocoding-api.open-meteo.com</code></td><td><span class="en">Search for small places that are not in the built-in city list, only when you search</span><span class="ar">البحث عن البلدات الصغيرة غير الموجودة في قائمة المدن المدمجة، عند طلبك فقط</span></td></tr>
     <tr><td><code>ipwho.is</code></td><td><span class="en">Approximate location, only if you press "Detect my location" or turn on the optional check at startup</span><span class="ar">تحديد الموقع التقريبي، فقط عند الضغط على «تحديد موقعي تلقائيًا» أو عند تفعيل التحقق الاختياري عند التشغيل</span></td></tr>
   </table>
   <h3 style="text-align:center;margin:44px 0 0"><span class="en">Check your download</span><span class="ar">تحقق من سلامة الملف</span></h3>
   <p class="sub" style="margin:8px auto 0"><span class="en">Compare the result with the fingerprint listed next to the download.</span><span class="ar">قارن الناتج بالبصمة المكتوبة بجانب رابط التنزيل.</span></p>
-  <pre>Get-FileHash .\HayyaAdhanDesktop_2.1_Setup.exe</pre>
-  <p class="sub" style="margin:18px auto 0"><span class="en">Scanned on VirusTotal: 0 of 70 security vendors flagged this file. <a href="https://www.virustotal.com/gui/file/ad66e637042fef290f7c9d16cecd3c6c152c77448d239b49a088462beb357379" rel="noopener">See the public report</a>.</span><span class="ar">فُحص الملف على VirusTotal: لم يُصنّفه أيٌّ من 70 محرّك حماية كملف ضار. <a href="https://www.virustotal.com/gui/file/ad66e637042fef290f7c9d16cecd3c6c152c77448d239b49a088462beb357379" rel="noopener">اطّلع على التقرير العام</a>.</span></p>
+  <pre>Get-FileHash .\HayyaAdhanDesktop_2.2_Setup.exe</pre>
 </div></section>
 
 <section class="alt"><div class="wrap">
   <div class="rule"></div>
   <h2><span class="en">Questions</span><span class="ar">أسئلة شائعة</span></h2>
   <p class="sub" style="margin-bottom:30px"></p>
-  <details><summary><span class="en">Does it work offline?</span><span class="ar">هل يعمل دون إنترنت؟</span></summary><p><span class="en">Times are downloaded and saved, so it keeps working offline for several weeks and refreshes when you are back online.</span><span class="ar">تُنزَّل المواقيت وتُحفظ على جهازك، ليواصل التطبيق العمل دون إنترنت لعدة أسابيع، ويحدّث المواقيت عند عودة الاتصال.</span></p></details>
+  <details><summary><span class="en">Does it work offline?</span><span class="ar">هل يعمل دون إنترنت؟</span></summary><p><span class="en">Times are downloaded and saved, so it keeps working offline for several weeks and refreshes when you are back online. The list of about 238,000 cities and towns is built in, so choosing your city works offline too.</span><span class="ar">تُنزَّل المواقيت وتُحفظ على جهازك، ليواصل التطبيق العمل دون إنترنت لعدة أسابيع، ويحدّث المواقيت عند عودة الاتصال. وقائمة المدن (نحو 238 ألف مدينة وبلدة) مضمّنة في التطبيق، فاختيار مدينتك لا يحتاج إلى إنترنت.</span></p></details>
   <details><summary><span class="en">Are the times accurate?</span><span class="ar">هل المواقيت دقيقة؟</span></summary><p><span class="en">They come from AlAdhan for your location and the method you choose. Please compare with your local mosque and adjust the method, the Asr setting or the minutes if your community follows a different one.</span><span class="ar">تُحدَّد المواقيت عبر خدمة AlAdhan وفق موقعك وطريقة الحساب التي تختارها. يُرجى مقارنتها بمواقيت مسجدك المحلي، وتعديل طريقة الحساب أو إعداد وقت العصر أو ضبط الدقائق عند الحاجة.</span></p></details>
   <details><summary><span class="en">Can I use my own Adhan?</span><span class="ar">هل أستطيع استخدام أذان خاص بي؟</span></summary><p><span class="en">Yes. In Settings, Alerts, choose your own MP3 for the short Adhan, the full Adhan or the Fajr Adhan.</span><span class="ar">نعم. من الإعدادات ثم التنبيهات اختر ملف MP3 خاصًّا بك للأذان القصير أو الأذان الكامل أو أذان الفجر.</span></p></details>
   <details><summary><span class="en">Which Windows versions work?</span><span class="ar">ما إصدارات Windows المدعومة؟</span></summary><p><span class="en">Windows 10 and Windows 11.</span><span class="ar">Windows 10 و Windows 11.</span></p></details>
@@ -188,7 +187,7 @@ footer a{margin:0 10px;color:var(--gold)}
 <footer><div class="wrap">
   <p><span class="en">A free project of</span><span class="ar">مشروع مجاني من</span> <b>Islamic Youth Soundwaves</b></p>
   <p><a href="https://www.youtube.com/@IslamicYouthSoundwaves">YouTube</a><a href="https://www.tiktok.com/@islamicyouthsoundwaves">TikTok</a><a href="https://www.instagram.com/islamicyouthsoundwave/">Instagram</a><a href="mailto:islamicyouthsoundwaves@gmail.com">Email</a></p>
-  <p style="opacity:.7;font-size:13px">© Islamic Youth Soundwaves. Prayer times: AlAdhan.com · City search: Open-Meteo (GeoNames) · Approximate location: ipwho.is</p>
+  <p style="opacity:.7;font-size:13px">© Islamic Youth Soundwaves. Prayer times: AlAdhan.com · City list: GeoNames (CC BY 4.0) · Small-place search: Open-Meteo · Approximate location: ipwho.is</p>
 </div></footer>
 
 <script>
